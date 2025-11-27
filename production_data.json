@@ -1,0 +1,54 @@
+{
+  "scenes": [
+    {
+      "Scene #": "1",
+      "Script Page": "1",
+      "Location": "INT. LIVING ROOM",
+      "Day/Night": "DAY",
+      "Description": "Sarah discovers the letter",
+      "Cast": "Sarah, John",
+      "Status": "Not Shot",
+      "Shoot Date": "",
+      "Notes": ""
+    }
+  ],
+  "shots": [
+    {
+      "Scene #": "1",
+      "Shot #": "1A",
+      "Shot Type": "Wide Shot",
+      "Camera": "A Cam",
+      "Lens": "35mm",
+      "Movement": "Static",
+      "Takes": 3,
+      "Selected Take": 2,
+      "Duration": "00:45",
+      "FPS": "24",
+      "Notes": "Good performance on take 2"
+    }
+  ],
+  "call_sheets": [
+    {
+      "Date": "2024-11-15",
+      "Call Time": "06:00",
+      "Location": "Studio A",
+      "Scenes": "1-3, 5",
+      "Cast": "Sarah, John, Mike",
+      "Crew Call": "05:30",
+      "Weather": "Clear",
+      "Notes": "Early call for sunrise scenes"
+    }
+  ],
+  "continuity": [
+    {
+      "Scene #": "1",
+      "Shot #": "1A",
+      "Timecode": "00:00:45",
+      "Costume": "Blue shirt, jeans",
+      "Props": "Coffee mug (full)",
+      "Hair": "Down, loose",
+      "Makeup": "Natural",
+      "Notes": "Watch continuity - mug level"
+    }
+  ]
+}
